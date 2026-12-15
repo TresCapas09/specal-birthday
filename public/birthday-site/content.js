@@ -20,8 +20,8 @@ window.BIRTHDAY_CONFIG = {
   // 0. DEBUG / GATE SWITCHES (set to false to skip straight to the main page)
   // --------------------------------------------------------------------------
   gates: {
-    pinCode: true,   // Set to false to turn off the 4-digit PIN lock screen
-    candles: true    // Set to false to turn off the cake / blow-out candle screen
+    pinCode: true,    // Set to false to turn off the 4-digit PIN lock screen
+    candles: true     // Set to false to turn off the cake / blow-out candle screen
   },
 
   // --------------------------------------------------------------------------
@@ -41,10 +41,10 @@ window.BIRTHDAY_CONFIG = {
   },
 
   // --------------------------------------------------------------------------
-  // 2. GATE 1 — LOCK SCREEN (0317 & 0901)
+  // 2. GATE 1 — LOCK SCREEN
   // --------------------------------------------------------------------------
   lockScreen: {
-    badge: "PRIVATE DELIVERY • DEC 16",
+    badge: "DELIVERY • DEC 16",
     title: "For Zia Only",
     subtitle: "Enter one of our 4-digit dates (MMDD) to open your birthday diary.",
     acceptedPins: {
@@ -73,9 +73,9 @@ window.BIRTHDAY_CONFIG = {
   // 4. COZY MUSIC PLAYER
   // --------------------------------------------------------------------------
   music: {
-    songTitle: "Cozy Birthday Note for Zia",
-    // Drop your MP3 into assets/audio/bgm.mp3 — if missing, built-in lullaby plays automatically!
-    audioFile: "./assets/audio/bgm.mp3",
+    songTitle: "Happy Birthday",
+    // If this file is missing, the built-in lullaby plays automatically.
+    audioFile: "./assets/audio/happy-birthday",
     autoPlayAfterCandles: true
   },
 
@@ -197,16 +197,25 @@ window.BIRTHDAY_CONFIG = {
       images: [
         "./assets/photos/random/IMG_1051.jpg",
         "./assets/photos/random/IMG_1177.jpg",
+        "./assets/photos/random/IMG_1042.jpg",
         "./assets/photos/random/IMG_1065.jpg",
         "./assets/photos/random/IMG_1160.jpg",
         "./assets/photos/random/myday.jpg",
         "./assets/photos/random/IMG_1044.jpg",
         "./assets/photos/random/IMG_1178.jpg",
         "./assets/photos/random/IMG_1179.jpg",
+        "./assets/photos/random/IMG_4321.jpg",
+        "./assets/photos/random/IMG_4353.jpg",
+        "./assets/photos/random/IMG_1053.jpg",
+        "./assets/photos/random/IMG_1181.jpg",
+        "./assets/photos/random/IMG_0736.jpg",
+        "./assets/photos/random/IMG_1172.jpg",
       ],
-      caption: "Wandering around Ketkai, grabbing food, and realizing even the simplest errands feel special when you're beside me.",
+      caption: "From post-oath-taking hangouts to endless 'asa ta mag kaon?' or 'asa ta mag laag?' loopsl; Ketkai, SM Downtown, and especially Ayala quietly became our favorite spot.",
       backNote:
-        "It doesn't even have to be a grand plan — walking around Ketkai, debating where to eat, and making you laugh in person beats everything else.",
+        "Some of my favorite days with you happened right here in Ayala with zero grand plans. " +
+        "Whether we're walking in circles deciding where to eat, sitting down talking for hours, seeing you laugh in person already makes my whole week. " +
+        "Funny how a regular mall turned into a place full of my favorite memories, and we're still adding more to it today.",
       sticker: "sneaker",
       tilt: "-2.0deg"
     }
@@ -218,20 +227,20 @@ window.BIRTHDAY_CONFIG = {
   envelopesSection: {
     eyebrow: "POCKET LETTERS",
     title: "Open When...",
-    subtitle: "Six little stationery envelopes you can revisit today or weeks after December 16."
+    subtitle: "Five pocket letters for today or whenever you need a quick reminder that I'm always in your corner."
   },
 
   envelopes: [
     {
-      id: "env-bday",
-      label: "Open first on December 16",
-      stamp: "DEC 16",
-      salutation: "Dearest Birthday Girl,",
+      id: "env-busy",
+      label: "Open when our schedules get too busy",
+      stamp: "SOON",
+      salutation: "Hi Ziaaaaaa,",
       body: [
-        "Happy, happy birthday, Zia Chloe! Before the day gets busy with greetings and notifications, I hope you take one deep breath and let yourself feel proud of how far you've come this year.",
-        "You studied hard, passed the nursing boards, took your oath as an RN, and handled everything life threw at you with quiet grace. Today, you don't have to take care of anyone else — let today take care of you."
+        "Between your new chapter as an RN and my final stretch of school stuff, there are definitely going to be weeks where our schedules don't line up easily.",
+        "Whenever we miss a hangout or only get a few minutes to talk, just know you're still my favorite person to catch up with. Even a quick coffee run at Ketkai or a short call at the end of the day already makes my week."
       ],
-      signOff: "Cheering for you always"
+      signOff: "See you on our next break"
     },
     {
       id: "env-duty",
@@ -239,52 +248,43 @@ window.BIRTHDAY_CONFIG = {
       stamp: "FOR MY RN",
       salutation: "Hey Nurse Zia,",
       body: [
-        "If you're opening this with sore feet, tired eyes, and zero social battery left after a heavy shift — first of all, drink some water and sit down.",
-        "Second, even on shifts that feel thankless or overwhelming, the patience and care you bring matter more than you realize. You don't even have to reply with full sentences tonight. Rest well; I'm right here whenever you wake up."
+        "Nurse Zia reporting for duty! 🫡🫡🫡",
+        "If you're opening this after a heavy shift with zero social battery left, first of all, drink some water, sit down, and give yourself a break.",
+        "Even on days that feel exhausting or thankless, the patience and care you bring to your work really matter. You don't have to reply with full sentences tonight. Just rest up, and message me whenever you wake up."
       ],
       signOff: "Proud of you, even on tough shifts"
     },
     {
-      id: "env-overthinking",
-      label: "Open when you're overthinking late at night",
-      stamp: "BREATHE",
-      salutation: "Hey Zia Chloe,",
+      id: "env-pickmeup",
+      label: "Open when you're having a slow or stressful day",
+      stamp: "PICK-ME-UP",
+      salutation: "Hellooo,",
       body: [
-        "Pause for ten seconds and unclench your shoulders. Whatever your mind is trying to solve all at once tonight doesn't need to be figured out before sunrise.",
-        "You never have to perform, rush, or have everything sorted out around me. Take things one gentle step at a time — and if you want company or just quiet reassurance, message me anytime."
+        "If today felt a little heavy, annoying, or just plain exhausting, take this as your reminder not to carry the whole day on your own.",
+        "Take a breather, e hug permente si Lotso if you're at home, and message me if you want to vent or just get distracted with random stories. I'm always down to help turn a bad day around."
       ],
-      signOff: "Always in your corner"
+      signOff: "Cheering you up anytime."
     },
     {
-      id: "env-asleep",
-      label: "Open when you fell asleep before saying goodnight",
-      stamp: "SLEEPYHEAD",
-      salutation: "Good morning to my favorite early sleeper,",
+      id: "env-career",
+      label: "Open when you're nervous about a new step",
+      stamp: "NEW CHAPTER",
+      salutation: "Hey there Ziaa,",
       body: [
-        "Let me guess: you woke up at 5 AM holding your phone, saw our unfinished chat from last night, and felt slightly guilty for knocking out mid-sentence again.",
-        "Zero apologies needed! Honestly, knowing you got real rest makes me happy. Hope you slept peacefully, putot — tell me about your dream over coffee."
+        "Whether you're prepping for hospital interviews, waiting on callbacks, or dealing with first-day jitters as a newly licensed RN, it's completely normal to feel nervous stepping into something unfamiliar.",
+        "Just remember the exact same work ethic and grit that carried you through review season and the boards is already in you. You earned that license—take it one step at a time, and know I'm always rooting for you.",
+        "Everybody makes mistakes sometimes, and sometimes those mistake can help us to grow better as a person to be in role with a good shape of heart just like you save other people."
       ],
-      signOff: "Zero goodnight penalties ever"
-    },
-    {
-      id: "env-5050",
-      label: "Open when you try to insist on 50/50",
-      stamp: "OVERRULED",
-      salutation: "Official Birthday Notice,",
-      body: [
-        "I know how independent and thoughtful you are (and how quickly you reach for your wallet every time we're out), which is actually one of the things I respect about you.",
-        "Still, under Birthday & Courtship Law, your 50/50 privileges are temporarily suspended whenever I want to treat you. Let yourself be spoiled every once in a while — you deserve it completely."
-      ],
-      signOff: "Management (No refunds allowed)"
+      signOff: "Cheering for you always"
     },
     {
       id: "env-admire",
       label: "Open when you wonder why you're special to me",
       stamp: "ALWAYS",
-      salutation: "Dear Zia Chloe,",
+      salutation: "Dear Zia.",
       body: [
-        "It isn't just the big milestones — though watching you become an RN was unforgettable. It's your humor, your kindness when nobody's watching, the way you carry yourself, and how natural it feels just walking beside you.",
-        "Since March 17, and especially since September 1, getting to know you has been the warmest part of my 2026."
+        "It isn't just the big milestones, though watching you earn that RN title was unforgettable. It's your humor, how grounded and kind you are even when you're tired, and how effortless it feels just walking around and talking with you.",
+        "From our first chats back on March 17 to courting you since September 1, getting to know you has easily been my favorite part of this year."
       ],
       signOff: "Grateful for you every day"
     }
@@ -293,14 +293,16 @@ window.BIRTHDAY_CONFIG = {
   // Final birthday letter
   finalLetter: {
     dateLine: "December 16, 2026",
-    greeting: "Dear Zia Chloe,",
+    greeting: "Happy Birthday, Zia Chloe,",
     paragraphs: [
-      "Happy Birthday! Looking back at everything this year held for you — from our very first conversations around March 17, to watching you conquer the nursing boards and take your oath as a Registered Nurse, to September 1 when you allowed me to court you — 2026 has genuinely been unforgettable because you were in it.",
-      "More than anything, I hope this new year of your life feels light, rewarding, and kind to you. As you step further into your journey as an RN, I hope you always remember to give yourself the same patience and care you give everyone else.",
-      "Thank you for being exactly who you are — funny, hardworking, thoughtful, occasionally sleepy at 9 PM, and effortlessly worth every effort. No rush on anything ahead of us; I'm just really happy I get to walk alongside you and celebrate you today."
+      "Happy birthday Ziaaaaaaaaaaaaa! Looking back at how our 2026 went. From our very first chats on March 17 that quietly became my favorite daily routine, all the way to today. I'm honestly just really grateful you came into my life when you did.",
+      "Watching you grind through review season made me admire your work ethic more than you know. Even when you were exhausted and buried in nursing reviewers, getting to sit across from you during quick coffee shop study dates or catch a short call at the end of the day already meant a lot to me. Seeing all those late nights finally pay off when you passed the boards and took your oath as Zia Chloe, RN was easily one of the best moments of my year. Super proud gyud ko nimo pirmi.",
+      "Thank you for trusting me on September 1 and giving me the chance to court you. Whether it's that Lotso bear keeping you company at home, walking around sa Ayala for the hundredth time trying to decide where to eat, or playing ML, the simplest hangouts with you always beat any grand plan.",
+      "As you start this new chapter as a newly licensed RN, I hope this year brings you good rest, fulfilling shifts, and plenty of reasons to smile. Ayaw kalimot ug pahuway ug tarong ha? You take care of everyone else so well, so make sure you take care of yourself too.",
+      "Take things at your own pace, enjoy every bit of your day today, and know that I'm always right here cheering you on."
     ],
-    closing: "Happy Birthday, Zia Chloe.",
-    signature: "With a lot of care (and strictly no 50/50 today)"
+    closing: "Happy Birthday again, Zia.",
+    signature: "James"
   },
 
   // --------------------------------------------------------------------------
@@ -312,41 +314,41 @@ window.BIRTHDAY_CONFIG = {
     position: "letter-corner",
     pages: [
       {
-        photo: "./assets/photos/march-17.jpg",
-        date: "March 17, 2026",
-        caption: "Our first little chapter",
-        note: "An ordinary day, an unexpected conversation. Who knew March 17 would become a date I would keep coming back to?"
+        photo: "./assets/photos/pics-of-her/before.jpg",
+        date: " ",
+        caption: " ",
+        photo2: "./assets/photos/pics-of-her/after.jpg"
       },
       {
-        photo: "./assets/photos/sept-01.jpg",
-        date: "September 1, 2026",
-        caption: "A yes, and a strawberry bear",
-        note: "The day you let me court you—and a little Miniso Lotso found his way to you. Thank you for trusting me with this chapter."
+        photo: "./assets/photos/pics-of-her/3.jpg",
+        date: " ",
+        caption: " ",
+        photo2: "./assets/photos/pics-of-her/2.jpg"
       },
       {
-        photo: "./assets/photos/rn-oath.jpg",
-        date: "Your RN milestone",
-        caption: "Two letters, so much hard work",
-        note: "Zia Chloe, RN. Behind those letters are so many quiet efforts. I hope you always remember how much you have earned this moment."
+        photo: "./assets/photos/pics-of-her/IMG_0675.jpg",
+        date: " ",
+        caption: " ",
+        photo2: "./assets/photos/pics-of-her/ice-cream.jpg"
       },
       {
-        photo: "./assets/photos/ketkai.jpg",
-        date: "Our everyday favorites",
-        caption: "Nowhere special, just with you",
-        note: "A walk around Ketkai, deciding what to eat, laughing at something silly. The little days deserve their own pages, too."
+        photo: "./assets/photos/pics-of-her/mirror.jpg",
+        date: " ",
+        caption: " ",
+        photo2: "./assets/photos/pics-of-her/selfie.jpg"
       },
       {
-        photo: "./assets/photos/early-sleep.jpg",
-        date: "The sleepy chapters",
-        caption: "Goodnight, even mid-sentence",
-        note: "Some conversations end with a goodnight. Ours sometimes end with you already asleep. No apologies needed, putot—rest is important."
+        photo: "./assets/photos/pics-of-her/google.jpg",
+        date: " ",
+        caption: " ",
+        photo2: "./assets/photos/pics-of-her/IMG_1046.jpg"
       },
       {
-        photo: "./assets/photos/dec-16.jpg",
-        date: "December 16, 2026",
-        caption: "A whole page just for you",
-        note: "Happy birthday, Zia Chloe. May the next pages hold gentle days, good sleep, little adventures, and plenty of reasons to smile."
-      }
+        photo: "./assets/photos/pics-of-her/second-to-last.jpg",
+        date: " ",
+        caption: " ",
+        photo2: "./assets/photos/pics-of-her/last.jpg"
+      },
     ]
   },
 
@@ -363,9 +365,9 @@ window.BIRTHDAY_CONFIG = {
     lines: [
       "September 1st Miniso Lotso, reporting for December 16 hug duty!",
       "Sending one big post-duty bear hug for my favorite RN.",
-      "Zero 50/50 on bear hugs either. Unlimited free refills!",
-      "Well now, birthday girl, come on in. There's always room for one more hug.",
-      "Strawberry department checking in: you're looking berry special today, Zia Chloe.",
+      "Unlimited free refills!",
+      "Well now, come on in. There's always room for one more hug.",
+      "Strawberry department checking in: you're looking berry special today, Zia.",
       "These little paws were made for big birthday squeezes. Ready? One, two… hug!",
       "That's my happy-bear shuffle. A little music, a little wiggle, a whole lot of birthday cheer.",
       "Long duty? Park those tired feet right here. This teddy's on comfort patrol.",

@@ -707,7 +707,10 @@
         el("span", { class: "diary-caption", text: entry.caption })
       ]));
       right.replaceChildren(
-        el("span", { class: "diary-note", text: entry.note }),
+        el("span", { class: "diary-polaroid" }, [
+          el("span", { class: "diary-tape", "aria-hidden": "true" }),
+          el("span", { class: "diary-photo" }, [diaryPhoto(entry.photo2 || entry.photo, entry.caption)])
+        ]),
         el("span", { class: "diary-page-number", text: (index + 1) + " / " + D.pages.length })
       );
       announcement.textContent = "Memory " + (index + 1) + " of " + D.pages.length + ": " + entry.date + ". " + entry.caption;

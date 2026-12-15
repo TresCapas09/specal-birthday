@@ -397,7 +397,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--rose); outline-
 .letter { background: var(--cream); border-radius: 6px; padding: 2rem 1.6rem 1.6rem; box-shadow: var(--shadow-card); background-image: repeating-linear-gradient(transparent 0 31px, #f7e3ea 31px 32px); background-position: 0 2.8rem; position: relative; }
 .letter .postmark { position: absolute; top: 16px; right: 16px; border: 2px solid var(--rose); color: var(--rose); font-size: 0.62rem; font-weight: 800; letter-spacing: 0.14em; padding: 4px 8px; border-radius: 6px; transform: rotate(6deg); opacity: 0.8; }
 .letter h3 { font-family: var(--hand); font-size: 1.9rem; font-weight: 700; margin: 0.6rem 0 0.6rem; color: var(--rose-deep); }
-.letter p { font-family: var(--hand); font-size: 1.4rem; line-height: 32px; margin: 0 0 32px; }
+.letter p { font-family: var(--hand); font-size: 1.4rem; line-height: 32px; margin: 0 0 32px; white-space: pre-line; }
 .letter .sign { text-align: right; color: var(--rose-deep); margin-bottom: 0; }
 
 /* ---------- Envelopes ---------- */
@@ -520,7 +520,7 @@ footer small { color: var(--ink-3); display: block; }
 .diary-date { display: block; margin-top: 12px; font-size: 12px; color: var(--rose-deep); font-weight: 700; text-align: center; }
 .diary-caption { display: block; margin-top: 5px; font: 24px/1.1 var(--hand); color: var(--ink); text-align: center; overflow-wrap: anywhere; }
 .diary-tape { position: absolute; top: -12px; left: 30%; width: 40%; height: 23px; background: repeating-linear-gradient(45deg, #f4b7cdcc 0 7px, #fce2ebcc 7px 14px); transform: rotate(3deg); }
-.diary-note { display: block; font: 27px/32px var(--hand); color: var(--ink); white-space: pre-wrap; overflow-wrap: anywhere; }
+.diary-right .diary-polaroid { transform: rotate(3deg); }
 .diary-page-number { position: absolute; right: 18px; bottom: 16px; color: var(--ink-2); font: 12px var(--sans); }
 .diary-spread > .diary-rings { width: 23px; }
 .diary-spread > .diary-rings i { height: 10px; }
@@ -531,8 +531,7 @@ footer small { color: var(--ink-3); display: block; }
   .final .letter.has-mini-diary { padding-bottom: 125px; }
   .diary-book { padding: 7px; border-width: 3px; }
   .diary-page { min-height: 325px; padding: 24px 11px 38px; }
-  .diary-right { padding: 24px 11px 45px 18px; justify-content: flex-start; }
-  .diary-note { font-size: 21px; line-height: 28px; }
+  .diary-right { padding: 24px 11px 45px 18px; }
   .diary-caption { font-size: 20px; }
   .diary-date { font-size: 12px; }
   .diary-polaroid { padding: 5px 5px 10px; }
