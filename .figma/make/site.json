@@ -1,4 +1,8 @@
 {
+  "title": "A Special Delivery for December 16",
+  "icons": {
+    "icon": "./birthday-site/assets/photos/lotso-bear.svg"
+  },
   "description": "A personalized birthday tribute for Chloe featuring favorite photos and a relationship timeline, celebrating shared memories and meaningful milestones.",
   "robots": {
     "index": false
