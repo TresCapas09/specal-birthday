@@ -1,0 +1,5 @@
+Drop your chosen song here and name it exactly:  bgm.mp3
+
+If this file is missing, the website plays a built-in music-box lullaby instead,
+so the music button always works. To use a different filename, change
+music.audioFile in content.js.

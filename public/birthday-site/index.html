@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>A Special Delivery for December 16</title>
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <meta name="theme-color" content="#fff7f9" />
+    <meta property="og:title" content="A Special Delivery for December 16" />
+    <meta property="og:description" content="Something small, made just for you." />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="locked">
+    <!-- Gate 1: keypad -->
+    <section id="lock" class="gate" aria-labelledby="lockTitle">
+      <div class="petals" id="lockPetals" aria-hidden="true"></div>
+      <div class="lock-card" id="lockCard">
+        <div class="lock-icon" id="lockIcon"></div>
+        <p class="eyebrow" id="lockBadge"></p>
+        <h1 class="lock-title" id="lockTitle"></h1>
+        <p class="lock-sub" id="lockSub"></p>
+        <div class="dots" id="dots" aria-live="polite"><i></i><i></i><i></i><i></i></div>
+        <p class="lock-msg" id="lockMsg" role="status"></p>
+        <div class="keypad" id="keypad"></div>
+      </div>
+    </section>
+
+    <!-- Gate 2: candles -->
+    <section id="candles" class="gate" hidden aria-labelledby="candleTitle">
+      <div class="candle-card">
+        <p class="eyebrow" id="candleEyebrow"></p>
+        <h2 class="candle-title" id="candleTitle"></h2>
+        <p class="candle-sub" id="candleSub"></p>
+        <div class="cake-wrap" id="cake" role="button" tabindex="0" aria-label="Tap the candles to blow them out"></div>
+        <div class="candle-actions">
+          <button class="btn" id="blowBtn" type="button">Tap to blow out the candles</button>
+          <button class="btn ghost" id="micBtn" type="button" style="color: inherit">Use microphone and blow</button>
+          <div class="meter" id="meterWrap" hidden><i id="meter"></i></div>
+          <p class="candle-note" id="candleNote" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <canvas id="confetti" aria-hidden="true"></canvas>
+
+    <!-- Music toggle -->
+    <div class="music" id="music" hidden>
+      <svg class="disc" viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="19" fill="#3a232b" />
+        <circle cx="20" cy="20" r="14" fill="none" stroke="#5c3a47" stroke-width="1" />
+        <circle cx="20" cy="20" r="10" fill="none" stroke="#5c3a47" stroke-width="1" />
+        <circle cx="20" cy="20" r="7" fill="#de5d86" />
+        <circle cx="20" cy="20" r="1.8" fill="#fff7f9" />
+        <path d="M8 12a15 15 0 0 1 8-6" stroke="#fff" stroke-opacity=".35" stroke-width="1.5" fill="none" stroke-linecap="round" />
+      </svg>
+      <div class="meta"><b id="songTitle"></b><span class="eq"><i></i><i></i><i></i></span></div>
+      <button class="tog" id="musicBtn" type="button" aria-label="Play music"></button>
+    </div>
+
+    <main id="main" hidden>
+      <!-- Hero -->
+      <header class="hero">
+        <div class="hero-grid">
+          <div>
+            <span class="badge" id="heroBadge"></span>
+            <h1 id="heroHeadline"></h1>
+            <p class="lead" id="heroLead"></p>
+            <p class="subnote" id="heroSub"></p>
+            <div class="counters" id="counters"></div>
+          </div>
+          <div class="hero-art">
+            <figure class="polaroid" id="heroPolaroid" style="--tilt: -3deg">
+              <span class="tape"></span>
+              <div class="ph"><img id="heroImg" alt="Birthday portrait" /></div>
+              <span class="stamp" id="heroStamp"></span>
+              <figcaption id="heroCap"></figcaption>
+            </figure>
+          </div>
+        </div>
+      </header>
+
+      <section class="section board" aria-labelledby="tlTitle">
+        <div class="wrap">
+          <div class="section-head reveal-on">
+            <p class="eyebrow" id="tlEyebrow"></p>
+            <h2 class="section-title" id="tlTitle"></h2>
+            <p class="section-sub" id="tlSub"></p>
+          </div>
+          <div class="timeline" id="timeline"></div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="envTitle">
+        <div class="wrap">
+          <div class="section-head reveal-on">
+            <p class="eyebrow" id="envEyebrow"></p>
+            <h2 class="section-title" id="envTitle"></h2>
+            <p class="section-sub" id="envSub"></p>
+          </div>
+          <div class="env-grid" id="envGrid"></div>
+        </div>
+      </section>
+
+      <section class="final" aria-labelledby="fl-greet">
+        <article class="letter reveal-on" id="finalLetter">
+          <!-- Populated only when miniDiary.enabled is true. -->
+          <div id="miniDiaryMount" hidden></div>
+        </article>
+        <div class="lotso-row reveal-on" id="lotsoRow">
+          <div class="lotso-talk">
+            <p class="lotso-caption" id="lotsoCaption"></p>
+            <p class="lotso-bubble" id="lotsoBubble" role="status" aria-live="polite" hidden></p>
+          </div>
+          <button class="lotso" id="lotso" type="button" aria-label="Tap Lotso for a bear hug">
+            <span class="lotso-art" id="lotsoArt"></span>
+            <span class="lotso-hint" id="lotsoHint"></span>
+          </button>
+        </div>
+      </section>
+
+      <footer>
+        <div class="row">
+          <button class="btn" id="relight" type="button">Relight the birthday candles</button>
+          <button class="btn ghost" id="relock" type="button">Lock the diary again</button>
+          <button class="btn ghost" id="resetAll" type="button">Reset opened letters</button>
+        </div>
+        <small>Made with care, just for her.</small>
+      </footer>
+    </main>
+
+    <div id="modalRoot"></div>
+
+    <script src="./content.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
